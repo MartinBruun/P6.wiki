@@ -1,1 +1,1 @@
-A description of the problem, as well as an overview of the different aspects of analysis which have been done (NOT coding focused!)
+A description of the problem, as well as an overview of the different aspects of analysis which have been done on the problem (NOT the solution!)
