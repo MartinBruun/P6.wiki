@@ -1,1 +1,0 @@
-A description of the necessary theory, software technical or otherwise, which is part of this project
