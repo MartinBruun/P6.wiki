@@ -40,7 +40,7 @@ The definition of defined is:
 A task has to have a connected pull request, where the code contains all necessary testnames (asserting false). The developer is then responsible to write the test code for the necessary tests and add sufficient tests.
 
 ##### Increment
-The increment is the output of the sprint, the amount if increased value the sprint gave.
+The increment is the output of the sprint, the amount of increased value the sprint gave.
 
 For something to be part of the increment, the task has to uphold the definition of done.
 
@@ -50,9 +50,9 @@ A task has to pass the continious integration checks, and have an accepted revie
 #### Roles
 Everyone is a developer, and therefore, everyone is responsible for the product as a whole.
 
-However, roles help with distributing the responsibilities between developers, making sure something gets done.
+However, roles help with distributing the responsibilities between developers, making sure the specific responsibility gets done.
 
-That is, a person undertaking the role of "tester" should not be the only person writing tests. The person should be the one that reminds the rest of the group, to be sure to making tests properly.
+As an example, a person undertaking the role of "tester" should not be the only person writing tests. The person should be the one that reminds the rest of the group, to be sure to making tests properly.
 
 With this definition, the project contains the following necessary roles.
 
@@ -64,28 +64,49 @@ Responsibilities:
 - The github issues and tasks should be ordered and correctly created
 
 ##### Scrum Master
-Scrum
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- here
 
 ##### Project Master
-Project
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- h
 
 ##### Tech Lead
-Lead
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- h
 
 ##### UX
-UX
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- h
 
 ##### Tester
-Test
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- h
 
 ##### Hacker
-Hack
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- h
 
 ##### Product Pusher
-push
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- h
 
 ##### Logger
-push
+
 
 ##### Counsellor Contact
 push
