@@ -1,1 +1,0 @@
-A description and overview of the different technologies we use
