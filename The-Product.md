@@ -8,6 +8,7 @@ The only shareholders in the product are the developers, however, it contains th
 
 Personas are described on a seperate wiki page, describing some archetypes and what their goals are in relation to using the system.
 Personas should reference what type of stakeholder the personas is part of.
+
 Contacts are also described on a seperate wiki page, describing the specific agreements we have with concrete individuals or companies.
 Contacts should reference what type of personas they are part of.
 
