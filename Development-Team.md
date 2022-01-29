@@ -1,8 +1,14 @@
 Describes how the development team has agreed to work together.
 
 ### Expectations
-- What are our expectations? 
-- What agreements do we have?
+- Everyone needs to communicate when they cant live up to some of these expectations. Cant get to some meetings, having personal problems, etc. As long as it is communicated, it is fair.
+- It is agreed we follow the Development Process specified below.
+- All communication internally is handled on discord.
+- All agreements should be documented on this wiki in one form or another.
+- Courses are just as important as the project. This should be respected.
+- Everyone should strive to do their best, but everyone also have the right to "offdays" or "offweeks" if necessary. If someone has an offday, a suppleant takes over.
+- Everyone have the right to finish tasks on their own time (even weekends or late at night) or begin tasks they just find interesting.
+- Following the last point. All work should be pushed to the respective pull request as  quickly as possible or, at latest, at the end of each workday, to increase transparancy.
 
 ### Development Process
 The scrum framework is used as a base, where it receives some additions as inspired from Extreme Programming or our own additions.
@@ -11,16 +17,35 @@ The development process can therefore be described by 5 events and 3 artefacts. 
 This writing should be a detailed description of how we work together, and should therefore be non-ambigious.
 
 #### Artefacts
-Artefacts
+Artefacts are items containing some description of valuable work to do (product backlog), being done now (sprint backlog) or have been done (increment)
+
+##### Defining valuable work
+Valuable work is measured in Tasks. A task is part of an Issue (that can have 1 to many Tasks).
+
+An Issue define a User Story, Feature or larger piece of necessary work.
+
+An Issue is part of a Milestone, which are the different meaningfull subdivision of releases of the product (the different versions, so to speak)
 
 ##### Product Backlog
-Product
+The product backlog contains all tasks necessary to create the product vision as it is right now.
+
+Tasks are added to the Product Backlog continiously, where they need to reference the Issue they are constituent of, and the project board "P6"
 
 ##### Sprint Backlog
-Sprint
+The sprint backlog contains all the tasks being worked on this sprint.
+
+For tasks to be added to the sprint backlog from the product backlog, it has to uphold the definition of defined
+
+The definition of defined is:
+A task has to have a connected pull request, where the code contains all necessary testnames (asserting false). The developer is then responsible to write the test code for the necessary tests and add sufficient tests.
 
 ##### Increment
-Increment
+The increment is the output of the sprint, the amount if increased value the sprint gave.
+
+For something to be part of the increment, the task has to uphold the definition of done.
+
+The definition of done is:
+A task has to pass the continious integration checks, and have an accepted review.
 
 #### Roles
 Everyone is a developer, and therefore, everyone is responsible for the product as a whole.
