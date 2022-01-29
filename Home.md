@@ -9,3 +9,5 @@ The wiki should answer questions regarding to:
 - [How are stakeholders handled, and who are they? What type of Personas are they?](/MartinBruun/P6/wiki/Personas)
 - [Which stakeholders do we have concrete contact with? What agreements do we have with them?](/MartinBruun/P6/wiki/Contacts)
 - [What theory and tools are used, and why are they used?](/MartinBruun/P6/wiki/Theory-and-Tools)
+
+This wiki also contains an [Idea Bank](/MartinBruun/P6/wiki/Idea-Bank) where everyone can write their idea if they have one.
