@@ -1,9 +1,9 @@
 The Product being build is a system where one can rent out and give access to different electronic services, typically machines.
 
-###Product Vision
+### Product Vision
 The vision is to enhance the sharing economy, which presently is on the rise, while also supporting ease of use in integrated software. The idea is that a software system should automate all the boring stuff (such as transactions, 
 
-###Target Audience
+### Target Audience
 The only shareholders in the product are the developers, however, it contains three broad categories of stakeholders.
 
 Personas are described on a seperate wiki page, describing some archetypes and what their goals are in relation to using the system.
@@ -11,18 +11,18 @@ Personas should reference what type of stakeholder the personas is part of.
 Contacts are also described on a seperate wiki page, describing the specific agreements we have with concrete individuals or companies.
 Contacts should reference what type of personas they are part of.
 
-####Counsellor
+#### Counsellor
 Being a University project, the project receives a counsellor which make sure to guide the project such that it upholds the curriculum.
 
-####Customers
+#### Customers
 Presently, there is one primary customer, being an Apartment Owner who wants a system that can replace their current washing machine system, which uses cash (that will soon be obsolete)
 
 There are also some auxiliary customers, being some contacts in municipalities that want a easier to use locking system of their renting of bike sheds, as well as some contacts where they use outdated locking systems that only uses cards, which make people forget them and find ways to circumvent the lock system.
 
-####Users
+#### Users
 As the primary customer is the Apartment Owner, our primary users will in the beginning be the tenants living in these apartments.
 
-###Needs
+### Needs
 The problems being solved by the product is different in relation to the different types of stakeholder.
 Since the counsellor is more a coach to the team, rather than an interesent directly, his/her needs will not be presented here.
 
@@ -32,7 +32,7 @@ Auxiliary needs could be: Interest in information on how its used, ease/automati
 For the users, there is a need to make the service as "invisible as possible", so they feel comparatively less burdened by the renting system, compared to the system which they use presently.
 Auxiliary needs could be: Make it possible to book the renting, use of feedback in relation to their renting, saving money depending on behaviour, making the system remember their user specific configurations, 
 
-###Product
+### Product
 A person can rent the system by using an unlocker (pincode, card, mobile app, etc.)
 And a person lend things to the system (such as washing machines, rooms with a padlock, parking spaces, tennis courts, etc.)
 The system is being developed to support supplementary features, including payment, booking, monitoring, feedback, infographics, personal configuration, etc.
