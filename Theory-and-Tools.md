@@ -4,7 +4,9 @@ There will however be a short description as to why it is used.
 
 ### Tools for (internal) development
 - Github Actions (Continious Integration)
+
 Useful for automating testing and making sure the master branch is always working.
+
 - The Scrum Framework
 Useful for organizing work in a framework we know from previous semesters
 - User Stories
