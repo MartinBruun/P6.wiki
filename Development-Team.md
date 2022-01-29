@@ -52,7 +52,7 @@ Everyone is a developer, and therefore, everyone is responsible for the product 
 
 However, roles help with distributing the responsibilities between developers, making sure something gets done.
 
-That is, a person undertaking the role of "tester" should not be the only person writing tests. The person should be the one that reminds the rest of the group, to be sure to making tests!
+That is, a person undertaking the role of "tester" should not be the only person writing tests. The person should be the one that reminds the rest of the group, to be sure to making tests properly.
 
 With this definition, the project contains the following necessary roles.
 
@@ -91,16 +91,26 @@ push
 push
 
 #### The Events
-Event
+Events are happenings which the development team goes through. Apart feom the Counselor Meeting, all events are taken directly from Scrum.
 
 ##### The Sprint
-Test
+Timebox: 10-14 working days
+The sprint contains all the events specified below. The concrete timebox is agreed upon during Planning.
 
 ##### Daily Standup
 Timebox 15 minutes. Answer the following questions.
 - What was done since last standup? Should it be added to the Log?
 - Anyone have problems with their current task?
 - Anyone needs a new task?
+
+##### Counselor Meeting
+Timebox: 1 hour
+
+Before meeting
+- ?
+
+During meeting
+- ?
 
 ##### Planning
 Timebox 1 hour. 
@@ -111,6 +121,7 @@ Before Planning
 
 During planning
 - What is the goal for the sprint?
+- How long should the sprint be?
 - Choose tasks from the Product Backlog
 - Make Planning Poker and discuss the tasks.
 - Make a prioritised Sprint Backlog
