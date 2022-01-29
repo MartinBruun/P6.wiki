@@ -4,7 +4,7 @@ All contributors are part of the project, and this wiki primarily seeks to docum
 
 The wiki should answer questions regarding to:
 - How does everyone work together? What are the expectations for this project?
-- [What is the Product which is being build? What problem is being solved by building it?](/The-Product)
+- [What is the Product which is being build? What problem is being solved by building it?](/MartinBruun/P6/wiki/The-Product)
 - How are stakeholders handled, and who are they?
 - What have stakeholders said during meetings?
 - What theory and tools are used, and why are they used?
