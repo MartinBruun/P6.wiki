@@ -120,7 +120,7 @@ Responsibilities:
 - Making sure the agenda for the Counsellor Meeting is made
 
 #### The Events
-Events are happenings which the development team goes through. Apart feom the Counselor Meeting, all events are taken directly from Scrum.
+Events are happenings which the development team goes through in specified amounts of time. Apart from the Counselor Meeting, all events are taken directly from Scrum.
 
 ##### The Sprint
 Timebox: 10-14 working days
