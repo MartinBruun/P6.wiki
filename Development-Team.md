@@ -106,10 +106,18 @@ Responsibilities:
 - h
 
 ##### Logger
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- Making sure agreements are added to the Log.
 
 
 ##### Counsellor Contact
-push
+Primary: ?
+Suppleant: ?
+Responsibilities:
+- Contacting the counesllor by Email.
+- Making sure the agenda for the Counsellor Meeting is made
 
 #### The Events
 Events are happenings which the development team goes through. Apart feom the Counselor Meeting, all events are taken directly from Scrum.
