@@ -9,6 +9,7 @@ Describes how the development team has agreed to work together.
 - Everyone should strive to do their best, but everyone also have the right to "offdays" or "offweeks" if necessary. If someone has an offday, a suppleant takes over.
 - Everyone have the right to finish tasks on their own time (even weekends or late at night) or begin tasks they just find interesting.
 - Following the last point. All work should be pushed to the respective pull request as  quickly as possible or, at latest, at the end of each workday, to increase transparancy.
+- In case the project becomes possible to make a business out of, the agreement is IMPORTANT!
 
 ### Development Process
 The scrum framework is used as a base, where it receives some additions as inspired from Extreme Programming or our own additions.
