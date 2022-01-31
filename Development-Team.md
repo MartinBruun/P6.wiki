@@ -37,7 +37,7 @@ The sprint backlog contains all the tasks being worked on this sprint.
 For tasks to be added to the sprint backlog from the product backlog, it has to uphold the definition of defined
 
 The definition of defined is:
-A task has to have a connected pull request, where the code contains all necessary testnames (asserting false). The developer is then responsible to write the test code for the necessary tests and add sufficient tests.
+A task has to have a connected pull request, where the code contains all necessary acceptance criteria presented as concrete testnames. During the grooming session, tests can be written directly, or, if there are time constraints, they can be set to asserting false.
 
 ##### Increment
 The increment is the output of the sprint, the amount of increased value the sprint gave.
