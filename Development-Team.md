@@ -58,69 +58,93 @@ With this definition, the project contains the following necessary roles.
 
 ##### Product Owner
 Primary: Martin
+
 Suppleant: Jakob
+
 Responsibilities: 
 - The product backlog should be well-groomed before sprints
 - The github issues and tasks should be ordered and correctly created
 
 ##### Scrum Master
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- here
+- Making sure we live up to agreements and culture we strive to become, as written on this wiki
 
 ##### Project Master
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- h
+- Making sure our project is being written continuously and lives up to the curriculum
+- Making sure Issues that have been documented gets the "Need documentation" label removed.
 
 ##### Tech Lead
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- h
+- Making sure we uphold a good software design and refactors our codebase
 
 ##### UX
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- h
+- Making sure we have a focus on useability and an end user perspective to our design.
+- Making sure we involve stakeholders to secure it is "fit for use" 
 
 ##### Tester
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- h
+- Making sure we write our tests
+- Making sure we have a good coverage
 
 ##### Hacker
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- h
+- Making sure we focus on how our program does NOT work, what can it do wrong and what vulnerabilities it can have
+- Should remind the team that we also should try to actively break the program
 
 ##### Product Pusher
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- h
+- Reminding the team that we should try to create quick, valuable increments
 
 ##### Logger
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
-- Making sure agreements are added to the Log.
+- Making sure agreements are added to the Log, which are relevant for stakeholders giving transparency.
 
 
 ##### Counsellor Contact
 Primary: ?
+
 Suppleant: ?
+
 Responsibilities:
 - Contacting the counesllor by Email.
 - Making sure the agenda for the Counsellor Meeting is made
 
 #### The Events
-Events are happenings which the development team goes through in specified amounts of time. Apart from the Counselor Meeting, all events are taken directly from Scrum.
+Events are happenings which the development team goes through in specified amounts of time. Apart from the Counselor Meeting and Grooming Meeting, all events are taken directly from Scrum.
 
 ##### The Sprint
 Timebox: 10-14 working days
@@ -133,13 +157,29 @@ Timebox 15 minutes. Answer the following questions.
 - Anyone needs a new task?
 
 ##### Counselor Meeting
-Timebox: 1 hour
+Timebox: 1 hour. The meeting is every XXXDAY
 
 Before meeting
-- ?
+- Send an agenda to the counsellor X amount of days before
 
 During meeting
-- ?
+- Go through the agenda.
+- WRITE EXPECTATIONS OF HOW THE MEETING IS SUPPOSED TO GO
+
+#### Grooming Meeting
+Timebox: 2 hours. The meeting is made by the Product Owner 0 to many times during the sprint.
+
+Before meeting:
+- Meeting is announced by the product owner
+- The product backlog needs Issues that are labelled "Need grooming"
+
+During meeting:
+- The team goes through an Issue one by one.
+- If an Issue is too large for a single pull request, split it up into multiple Issues
+- After this, for each Issue create a pull request that is expected to fix the Issue. Write "Fixes #1" in the pull request, if it fixes issue #1
+(This is done, so that when a pull request is merged, the Issue is automatically closed)
+- In each pull request create testnames (best is tests directly) that should pass for the Issue to be resolved.
+- Create any new Issues that come up from this discussion as Suggestions that can be groomed later.
 
 ##### Planning
 Timebox 1 hour. 
