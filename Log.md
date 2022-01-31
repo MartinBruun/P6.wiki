@@ -1,7 +1,19 @@
+### Initial Issues created
+31/01/2022 - Martin BM
+
+Initial issues are created to make the basis for future work. Also, it is tested if this log system might be of use.
+
+### First meeting with Contact: Morten Bruun Jacobsen
+30/01/2022 - Martin BM
+
+First meeting with one of the key stakeholders, where only the product owner Martin BM was present.
+In general, the product vision was mostly shared between the product owner and Morten, where the key qualities of the product could be summarized as: secure, simple and reliable. Morten wants a system with as little input from him as possible, and it was agreed he would be available at all times.
+
+A more complete summary was written during the meeting, which can be requested.
 
 ### First Entry
-29/01/2022
-Martin
+29/01/2022 - Martin BM
+
 This page is created as a form of log, where agreements can be written for future reference.
 This is primarily in relation to agreements that are important to be "public", that is agreements with stakeholders for instance, or agreements about specific design choices that might be relevant to stakeholders.
 
