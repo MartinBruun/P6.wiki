@@ -6,31 +6,31 @@ Describes how the development team has agreed to work together.
 - All communication internally is handled on discord.
 - All agreements should be documented on this wiki in one form or another.
 - Courses are just as important as the project. This should be respected.
-- Everyone should strive to do their best, but everyone also have the right to "offdays" or "offweeks" if necessary. If someone has an offday, a suppleant takes over.
+- Everyone should strive to do their best, but everyone also have the right to "off-days" or "off-weeks" if necessary. If someone has an off-day, a suppliant takes over.
 - Everyone have the right to finish tasks on their own time (even weekends or late at night) or begin tasks they just find interesting.
-- Following the last point. All work should be pushed to the respective pull request as  quickly as possible or, at latest, at the end of each workday, to increase transparancy.
+- Following the last point. All work should be pushed to the respective pull request as  quickly as possible or, at latest, at the end of each workday, to increase transparency.
 - In case the project becomes possible to make a business out of, the agreement is IMPORTANT!
 
 ### Development Process
 The scrum framework is used as a base, where it receives some additions as inspired from Extreme Programming or our own additions.
 
-The development process can therefore be described by 5 events and 3 artefacts. We also use the roles of scrum, but do add some more.
-This writing should be a detailed description of how we work together, and should therefore be non-ambigious.
+The development process can therefore be described by 5 events and 3 artifacts. We also use the roles of scrum, but do add some more.
+This writing should be a detailed description of how we work together, and should therefore be non-ambiguous.
 
-#### Artefacts
-Artefacts are items containing some description of valuable work to do (product backlog), being done now (sprint backlog) or have been done (increment)
+#### Artifacts
+Artifacts are items containing some description of valuable work to do (product backlog), being done now (sprint backlog) or have been done (increment)
 
 ##### Defining valuable work
-Valuable work is measured in Tasks. A task is part of an Issue (that can have 1 to many Tasks).
+Valuable work is measured in Tasks. A task is a concrete pull request that is set to create some code. A task is linked to an Issue.
 
-An Issue define a User Story, Feature or larger piece of necessary work.
+An Issue define a User Story or some work that is necessary to do. Issues are closed automatically when its pull request is merged/Task is declared done, but can be reopened if it is later deemed necessary.
 
-An Issue is part of a Milestone, which are the different meaningfull subdivision of releases of the product (the different versions, so to speak)
+An Issue is part of a Milestone, which are the different meaningful subdivision of releases of the product. When a milestone is achieved, there should be created a release on GitHub.
 
 ##### Product Backlog
 The product backlog contains all tasks necessary to create the product vision as it is right now.
 
-Tasks are added to the Product Backlog continiously, where they need to reference the Issue they are constituent of, and the project board "P6"
+Tasks are added to the Product Backlog continuously, where they need to reference the Issue they are constituent of, and the project board "P6"
 
 ##### Sprint Backlog
 The sprint backlog contains all the tasks being worked on this sprint.
@@ -38,7 +38,7 @@ The sprint backlog contains all the tasks being worked on this sprint.
 For tasks to be added to the sprint backlog from the product backlog, it has to uphold the definition of defined
 
 The definition of defined is:
-A task has to have a connected pull request, where the code contains all necessary acceptance criteria presented as concrete testnames. During the grooming session, tests can be written directly, or, if there are time constraints, they can be set to asserting false.
+A task has to have a connected pull request, where the code contains all necessary acceptance criteria presented as concrete test-names. During the grooming session, tests can be written directly, or, if there are time constraints, they can be set to asserting false.
 
 ##### Increment
 The increment is the output of the sprint, the amount of increased value the sprint gave.
@@ -46,7 +46,7 @@ The increment is the output of the sprint, the amount of increased value the spr
 For something to be part of the increment, the task has to uphold the definition of done.
 
 The definition of done is:
-A task has to pass the continious integration checks, and have an accepted review.
+A task has to pass the continuous integration checks, and have an accepted review.
 
 #### Roles
 Everyone is a developer, and therefore, everyone is responsible for the product as a whole.
@@ -60,7 +60,7 @@ With this definition, the project contains the following necessary roles.
 ##### Product Owner
 Primary: Martin
 
-Suppleant: Jakob
+Suppliant: Jakob
 
 Responsibilities: 
 - The product backlog should be well-groomed before sprints
@@ -69,7 +69,7 @@ Responsibilities:
 ##### Scrum Master
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
 - Making sure we live up to agreements and culture we strive to become, as written on this wiki
@@ -77,7 +77,7 @@ Responsibilities:
 ##### Project Master
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
 - Making sure our project is being written continuously and lives up to the curriculum
@@ -86,24 +86,24 @@ Responsibilities:
 ##### Tech Lead
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
-- Making sure we uphold a good software design and refactors our codebase
+- Making sure we uphold a good software design and refactors our code base
 
 ##### UX
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
-- Making sure we have a focus on useability and an end user perspective to our design.
+- Making sure we have a focus on usability and an end user perspective to our design.
 - Making sure we involve stakeholders to secure it is "fit for use" 
 
 ##### Tester
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
 - Making sure we write our tests
@@ -112,7 +112,7 @@ Responsibilities:
 ##### Hacker
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
 - Making sure we focus on how our program does NOT work, what can it do wrong and what vulnerabilities it can have
@@ -121,7 +121,7 @@ Responsibilities:
 ##### Product Pusher
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
 - Reminding the team that we should try to create quick, valuable increments
@@ -129,20 +129,20 @@ Responsibilities:
 ##### Logger
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
 - Making sure agreements are added to the Log, which are relevant for stakeholders giving transparency.
 
 
-##### Counsellor Contact
+##### Counselor Contact
 Primary: ?
 
-Suppleant: ?
+Suppliant: ?
 
 Responsibilities:
-- Contacting the counesllor by Email.
-- Making sure the agenda for the Counsellor Meeting is made
+- Contacting the counselor by Email.
+- Making sure the agenda for the Counselor Meeting is made
 
 #### The Events
 Events are happenings which the development team goes through in specified amounts of time. Apart from the Counselor Meeting and Grooming Meeting, all events are taken directly from Scrum.
@@ -161,7 +161,7 @@ Timebox 15 minutes. Answer the following questions.
 Timebox: 1 hour. The meeting is every XXXDAY
 
 Before meeting
-- Send an agenda to the counsellor X amount of days before
+- Send an agenda to the counselor X amount of days before
 
 During meeting
 - Go through the agenda.
@@ -179,7 +179,7 @@ During meeting:
 - If an Issue is too large for a single pull request, split it up into multiple Issues
 - After this, for each Issue create a pull request that is expected to fix the Issue. Write "Fixes #1" in the pull request, if it fixes issue #1
 (This is done, so that when a pull request is merged, the Issue is automatically closed)
-- In each pull request create testnames (best is tests directly) that should pass for the Issue to be resolved.
+- In each pull request create test-names (best is tests directly) that should pass for the Issue to be resolved.
 - Create any new Issues that come up from this discussion as Suggestions that can be groomed later.
 
 ##### Planning
@@ -194,7 +194,7 @@ During planning
 - How long should the sprint be?
 - Choose tasks from the Product Backlog
 - Make Planning Poker and discuss the tasks.
-- Make a prioritised Sprint Backlog
+- Make a prioritized Sprint Backlog
 - Add or Remove tasks as necessary (can be done during the sprint, but should be kept to a minimum)
 - Add a log entry with the sprint goal
 
@@ -205,7 +205,7 @@ Timebox: 1-2 hour
 
 Before Review
 - Invite any relevant Stakeholders for the review
-- Create a log entry titled "Review" which summarises the review.
+- Create a log entry titled "Review" which summarizes the review.
 
 During Review
 - Present Issues done and Issues not done
@@ -219,7 +219,7 @@ Timebox 1-2 hour
 
 Before Retrospective
 - Check the Idea Bank
-- Create a log entry titled "Retrospective" where the retrospective is summarised.
+- Create a log entry titled "Retrospective" where the retrospective is summarized.
 
 During Retrospective
 - Let people talk freely, but make sure to discuss both what we do well (and should continue doing), and what we are missing (and maybe should start or stop doing)
