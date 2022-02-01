@@ -34,6 +34,6 @@ For the users, there is a need to make the service as "invisible as possible", s
 Auxiliary needs could be: Make it possible to book the renting, use of feedback in relation to their renting, saving money depending on behaviour, making the system remember their user specific configurations, 
 
 ### Product
-A person can rent the system by using an unlocker (pincode, card, mobile app, etc.)
-And a person lend things to the system (such as washing machines, rooms with a padlock, parking spaces, tennis courts, etc.)
+A person can rent the use of electronic machines by using an unlocker (pincode, card, mobile app, etc.)
+And a person lend electronic machines to the system (such as washing machines, rooms with a padlock, parking spaces, tennis courts, etc.)
 The system is being developed to support supplementary features, including payment, booking, monitoring, feedback, infographics, personal configuration, etc.
