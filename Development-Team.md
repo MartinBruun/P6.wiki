@@ -67,41 +67,42 @@ Responsibilities:
 - The github issues and tasks should be ordered and correctly created
 
 ##### Scrum Master
-Primary: ?
+Primary: Jakob
 
-Suppliant: ?
+Suppliant: Marco
 
 Responsibilities:
 - Making sure we live up to agreements and culture we strive to become, as written on this wiki
+- The primary responsibility is to "protect the development team from the product owner"
 
 ##### Project Master
-Primary: ?
+Primary: Rasmus
 
-Suppliant: ?
+Suppliant: Martin BM
 
 Responsibilities:
 - Making sure our project is being written continuously and lives up to the curriculum
 - Making sure Issues that have been documented gets the "Need documentation" label removed.
 
 ##### Tech Lead
-Primary: ?
+Primary: Marco
 
-Suppliant: ?
+Suppliant: Martin
 
 Responsibilities:
 - Making sure we uphold a good software design and refactors our code base
 
 ##### UX
-Primary: ?
+Primary: Jakob
 
-Suppliant: ?
+Suppliant: Rasmus
 
 Responsibilities:
 - Making sure we have a focus on usability and an end user perspective to our design.
 - Making sure we involve stakeholders to secure it is "fit for use" 
 
 ##### Tester
-Primary: ?
+Primary: Jakob
 
 Suppliant: ?
 
@@ -110,7 +111,7 @@ Responsibilities:
 - Making sure we have a good coverage
 
 ##### Hacker
-Primary: ?
+Primary: Marco
 
 Suppliant: ?
 
@@ -119,15 +120,15 @@ Responsibilities:
 - Should remind the team that we also should try to actively break the program
 
 ##### Product Pusher
-Primary: ?
+Primary: Jakob
 
 Suppliant: ?
 
 Responsibilities:
-- Reminding the team that we should try to create quick, valuable increments
+- Reminding the team that we should try to create quick, valuable increments as measured by the sprint calendar (NOT by weeks or days!)
 
 ##### Logger
-Primary: ?
+Primary: Martin
 
 Suppliant: ?
 
@@ -136,7 +137,7 @@ Responsibilities:
 
 
 ##### Supervisor Contact
-Primary: ?
+Primary: Rasmus
 
 Suppliant: ?
 
@@ -226,3 +227,4 @@ During Retrospective
 - Use the last 10-15 minutes to discuss concrete actions that should be taken, or revisions to our workflow.
 - Assign actions to the relevant roles, and update the roles responsibility in the wiki.
 - If there are any revisions to how we do things, remember to update the wiki.
+- Roles (especially Scrum Master roles) can be changed during the retrospective
