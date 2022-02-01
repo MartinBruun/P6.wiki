@@ -74,6 +74,7 @@ Suppliant: Marco
 Responsibilities:
 - Making sure we live up to agreements and culture we strive to become, as written on this wiki
 - The primary responsibility is to "protect the development team from the product owner"
+- The Scrum Master role is expected to change between the non-PO developers in the different sprints (including suppliant!)
 
 ##### Project Master
 Primary: Rasmus
