@@ -4,6 +4,7 @@ Describes how the development team has agreed to work together.
 - Everyone needs to communicate when they cant live up to some of these expectations. Cant get to some meetings, have work that day, having personal problems, etc. As long as it is communicated, it is fair.
 - It is agreed we follow the Development Process specified below.
 - All communication internally is handled on discord.
+- It is expected people are available in their digital office when working on the project at any time.
 - All agreements should be documented on this wiki in one form or another.
 - Courses are just as important as the project. This should be respected.
 - Everyone should strive to do their best, but everyone also have the right to "off-days" or "off-weeks" if necessary. If someone has an off-day, a suppliant takes over.
@@ -100,12 +101,13 @@ Suppliant: Rasmus
 
 Responsibilities:
 - Making sure we have a focus on usability and an end user perspective to our design.
-- Making sure we involve stakeholders to secure it is "fit for use" 
+- Making sure we involve stakeholders to secure it is "fit for use"
+- Reminding the team that we should try to create quick, valuable increments as measured by the sprint calendar (NOT by weeks or days!)
 
 ##### Tester
 Primary: Jakob
 
-Suppliant: ?
+Suppliant: Marco
 
 Responsibilities:
 - Making sure we write our tests
@@ -114,24 +116,16 @@ Responsibilities:
 ##### Hacker
 Primary: Marco
 
-Suppliant: ?
+Suppliant: Rasmus
 
 Responsibilities:
 - Making sure we focus on how our program does NOT work, what can it do wrong and what vulnerabilities it can have
 - Should remind the team that we also should try to actively break the program
 
-##### Product Pusher
-Primary: Jakob
-
-Suppliant: ?
-
-Responsibilities:
-- Reminding the team that we should try to create quick, valuable increments as measured by the sprint calendar (NOT by weeks or days!)
-
 ##### Logger
 Primary: Martin
 
-Suppliant: ?
+Suppliant: Marco
 
 Responsibilities:
 - Making sure agreements are added to the Log, which are relevant for stakeholders giving transparency.
@@ -140,7 +134,7 @@ Responsibilities:
 ##### Supervisor Contact
 Primary: Rasmus
 
-Suppliant: ?
+Suppliant: Martin
 
 Responsibilities:
 - Contacting the supervisor by Email.
