@@ -21,7 +21,7 @@ This writing should be a detailed description of how we work together, and shoul
 Artifacts are items containing some description of valuable work to do (product backlog), being done now (sprint backlog) or have been done (increment)
 
 ##### Defining valuable work
-Valuable work is measured in Tasks. A task is a concrete pull request that is set to create some code. A task is linked to an Issue.
+Valuable work are Tasks, which seek to close Issues, ie. Tasks that implement some feature or enhancement to the product, which a stakeholder finds valuable. A task is a concrete pull request that is set to create some code. A task is linked to a concrete Issue.
 
 An Issue define a User Story or some work that is necessary to do. Issues are closed automatically when its pull request is merged/Task is declared done, but can be reopened if it is later deemed necessary.
 
@@ -135,17 +135,17 @@ Responsibilities:
 - Making sure agreements are added to the Log, which are relevant for stakeholders giving transparency.
 
 
-##### Counselor Contact
+##### Supervisor Contact
 Primary: ?
 
 Suppliant: ?
 
 Responsibilities:
-- Contacting the counselor by Email.
-- Making sure the agenda for the Counselor Meeting is made
+- Contacting the supervisor by Email.
+- Making sure the agenda for the Supervisor Meeting is made
 
 #### The Events
-Events are happenings which the development team goes through in specified amounts of time. Apart from the Counselor Meeting and Grooming Meeting, all events are taken directly from Scrum.
+Events are happenings which the development team goes through in specified amounts of time. Apart from the Supervisor Meeting and Grooming Meeting, all events are taken directly from Scrum.
 
 ##### The Sprint
 Timebox: 10-14 working days
@@ -157,11 +157,11 @@ Timebox 15 minutes. Answer the following questions.
 - Anyone have problems with their current task?
 - Anyone needs a new task?
 
-##### Counselor Meeting
+##### Supervisor Meeting
 Timebox: 1 hour. The meeting is every XXXDAY
 
 Before meeting
-- Send an agenda to the counselor X amount of days before
+- Send an agenda to the supervisor X amount of days before
 
 During meeting
 - Go through the agenda.
