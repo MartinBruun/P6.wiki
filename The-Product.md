@@ -6,22 +6,22 @@ The vision is to enhance the sharing economy, which presently is on the rise, wh
 ### Target Audience
 The only shareholders in the product are the developers, however, it contains three broad categories of stakeholders.
 
-Personas are described on a seperate wiki page, describing some archetypes and what their goals are in relation to using the system.
+Personas are described on a separate wiki page, describing some archetypes and what their goals are in relation to using the system.
 Personas should reference what type of stakeholder the personas is part of.
 
-Contacts are also described on a seperate wiki page, describing the specific agreements we have with concrete individuals or companies.
+Contacts are also described on a separate wiki page, describing the specific agreements we have with concrete individuals or companies.
 Contacts should reference what type of personas they are part of.
 
 #### Supervisor
-Being a University project, the project receives a Supervisor which make sure to guide the project such that it upholds the curriculum.
+Being a University project, the project receives a Supervisor who guides the project such that it upholds the curriculum.
 
 #### Customers
-Presently, there is one primary customer, being an Apartment Owner who wants a system that can replace their current washing machine system, which uses cash, since cash becomes increasingly difficult to acquire.
+Presently, there is one primary customer, being an Apartment Building Owner who wants a system that can replace their current washing machine system, which uses cash, since cash becomes increasingly difficult to acquire.
 
 There are also some auxiliary customers, being some contacts in municipalities that want a easier to use locking system of their renting of bike sheds, as well as some contacts where they use outdated locking systems that only uses cards, which make people forget them and find ways to circumvent the lock system.
 
 #### Users
-As the primary customer is the Apartment Owner, our primary users will in the beginning be the tenants living in these apartments.
+As the primary customer is the Apartment Bulding Owner, our primary users will in the beginning be the tenants living in these apartments.
 
 ### Needs
 The problems being solved by the product is different in relation to the different types of stakeholder.
