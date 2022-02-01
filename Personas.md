@@ -4,12 +4,12 @@ Personas have a name, typically the role they have, a description of who they ar
 
 SubPersonas share the same goals as the parent personas, but have important clarifying descriptions.
 
-### Apartment Owner
+### Apartment Building Owner
 #### Description
-- A person owning an apartment that want to rent out machines, typically washing machines.
+- A person owning one to more apartment buildings that want to rent out machines, typically washing machines.
 
 #### Goals
-- Wants a system that just makes the Apartment Owner richer with a minimum of interaction with the system itself.
+- Wants a system that just makes the Apartment Building Owner richer with a minimum of interaction with the system itself.
 
 ### Tenant
 #### Description
