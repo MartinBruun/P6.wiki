@@ -1,7 +1,7 @@
 The Product being build is a system where one can rent out and give access to different electronic services, typically machines.
 
 ### Product Vision
-The vision is to enhance the sharing economy, which presently is on the rise, while also supporting ease of use in integrated software and the service economy. The idea is that a software system should automate all the boring stuff, such as transactions. If a system could be made, where the "lenders" would only experience they get richer, and the "renters" only experience they get more easily available / seamless opportunities and services, it would be of huge benefit to the users on a day to day basis as well as tap into the ideal of we should start sharing more.
+The vision is to support the ease of use in integrated software and the service economy. The idea is that a software system should automate all the boring stuff, such as transactions. If a system could be made, where the "lenders" would only experience they get richer, and the "renters" only experience they get more easily available / seamless opportunities and services, it would be of huge benefit to the users on a day to day basis as well as tap into the ideal of we should start sharing more.
 
 ### Target Audience
 The only shareholders in the product are the developers, however, it contains three broad categories of stakeholders.
