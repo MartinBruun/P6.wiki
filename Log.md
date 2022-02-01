@@ -1,3 +1,8 @@
+### First developer meeting
+01/02/2022 - Martin BM
+
+This wiki was reviewed and accepted by the whole development team.
+
 ### Initial Issues created
 31/01/2022 - Martin BM
 
