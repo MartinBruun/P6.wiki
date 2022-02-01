@@ -25,7 +25,6 @@ As the primary customer is the Apartment Bulding Owner, our primary users will i
 
 ### Needs
 The problems being solved by the product is different in relation to the different types of stakeholder.
-Since the supervisor is more a coach to the team, rather than an interesent directly, his/her needs will not be presented here.
 
 For the customer, there is a need to automate all the boring work being involved in lending either obligatory or optional services they have access to.
 Auxiliary needs could be: Interest in information on how its used, ease/automation of advertisement to other potential users,
