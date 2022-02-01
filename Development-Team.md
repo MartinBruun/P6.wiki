@@ -1,7 +1,7 @@
 Describes how the development team has agreed to work together.
 
 ### Expectations
-- Everyone needs to communicate when they cant live up to some of these expectations. Cant get to some meetings, having personal problems, etc. As long as it is communicated, it is fair.
+- Everyone needs to communicate when they cant live up to some of these expectations. Cant get to some meetings, have work that day, having personal problems, etc. As long as it is communicated, it is fair.
 - It is agreed we follow the Development Process specified below.
 - All communication internally is handled on discord.
 - All agreements should be documented on this wiki in one form or another.
