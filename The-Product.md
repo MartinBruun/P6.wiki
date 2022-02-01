@@ -16,7 +16,7 @@ Contacts should reference what type of personas they are part of.
 Being a University project, the project receives a Supervisor which make sure to guide the project such that it upholds the curriculum.
 
 #### Customers
-Presently, there is one primary customer, being an Apartment Owner who wants a system that can replace their current washing machine system, which uses cash (that will soon be obsolete)
+Presently, there is one primary customer, being an Apartment Owner who wants a system that can replace their current washing machine system, which uses cash, since cash becomes increasingly difficult to acquire.
 
 There are also some auxiliary customers, being some contacts in municipalities that want a easier to use locking system of their renting of bike sheds, as well as some contacts where they use outdated locking systems that only uses cards, which make people forget them and find ways to circumvent the lock system.
 
