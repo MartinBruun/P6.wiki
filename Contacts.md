@@ -4,7 +4,7 @@ A contact has a name, a description of what type of personas the contact is, con
 
 ### Morten Bruun Jacobsen
 #### Personas
-An Apartment Owner.
+An Apartment Building Owner.
 
 #### Contact Information
 It has not been agreed, if we may publish his contact information with him on this public site.
