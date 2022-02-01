@@ -169,7 +169,7 @@ During meeting
 - Go through the agenda.
 - WRITE EXPECTATIONS OF HOW THE MEETING IS SUPPOSED TO GO
 
-#### Grooming Meeting
+##### Grooming Meeting
 Timebox: 2 hours. The meeting is made by the Product Owner 0 to many times during the sprint.
 
 Before meeting:
@@ -181,8 +181,9 @@ During meeting:
 - If an Issue is too large for a single pull request, split it up into multiple Issues
 - After this, for each Issue create a pull request that is expected to fix the Issue. Write "Fixes #1" in the pull request, if it fixes issue #1
 (This is done, so that when a pull request is merged, the Issue is automatically closed)
-- In each pull request create test-names (best is tests directly) that should pass for the Issue to be resolved.
+- In each pull request create test-names (best is write tests directly) that should pass for the Issue to be resolved.
 - Create any new Issues that come up from this discussion as Suggestions that can be groomed later.
+- In case a pull request does some fair amount of work, but can't complete the issue, just remove the "Fixes #1" comment, review and merge the work into the master branch, and add "Needs grooming" to the Issue it was part of.
 
 ##### Planning
 Timebox 1 hour. 
