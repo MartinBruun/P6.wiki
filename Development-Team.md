@@ -36,9 +36,9 @@ Tasks are added to the Product Backlog continuously, where they need to referenc
 ##### Sprint Backlog
 The sprint backlog contains all the tasks being worked on this sprint.
 
-For tasks to be added to the sprint backlog from the product backlog, it has to uphold the definition of defined
+For tasks to be added to the sprint backlog from the product backlog, it has to uphold the definition of ready
 
-The definition of defined is:
+The definition of ready is:
 A task has to have a connected pull request, where the code contains all necessary acceptance criteria presented as concrete test-names. During the grooming session, tests can be written directly, or, if there are time constraints, they can be set to asserting false.
 
 ##### Increment
