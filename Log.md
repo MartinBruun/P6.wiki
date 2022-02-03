@@ -2,12 +2,16 @@
 03/02/2022 - Martin BM
 
 Agenda with potential Supervisor Timothy:
+
 - The developers presented what they wanted.
+
 We want good communication with our supervisor, and one who is invested
 
 - Timothys interests and background
+
 Interested in how we get "software into the real world". Focus on AI and "real world applications" -> "how it effects people"
-Techniques are physical design, drones -> "Beredskabsstyrelsen".
+
+Techniques are physical design, have created drones -> "Beredskabsstyrelsen".
 
 - We discuss how it might work
 Martin presented the idea written in the Product Vision
