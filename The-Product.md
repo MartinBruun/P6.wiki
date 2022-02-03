@@ -48,5 +48,6 @@ Being a university bachelors of science project, it needs to have a focus on a r
 - Feedback: Receiving physical feedback from a machine that a transaction had occured, getting feedback when your lock is done (wash finished), and getting feedback from a lock system you might have forgotten (the bike in the shed).
 - Interoperability: The system seeks to create a way to make many different modes of authentication interoperate with many different kinds of locks. A card can be used for a washing machine and an app for a bike shed, but both are used by the same user perhaps. This also give rise to authentication and security related issues, as stated above.
 - Infographics: Getting a visual representation of ones rentals and lendings.
+- Economics-in-the-loop: Given how people make transactions, and the given economic environment (power price, evaluation of value in the given area, etc.) there could be given a recommended price / price range which could be chosen (idealistically: Making it cheaper in poor areas / social responsibility "Pure Business": taking the highest price possible)
 
 It is important to clarify that this project won't have large amounts of objective data (to use for MI), but have high availability of stakeholders to verify the "fit for use" and non-functional requirements that the system would receive.
