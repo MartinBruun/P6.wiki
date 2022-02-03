@@ -1,3 +1,23 @@
+### First Supervisor meeting
+03/02/2022 - Martin BM
+
+Agenda with potential Supervisor Timothy:
+- The developers presented what they wanted.
+We want good communication with our supervisor, and one who is invested
+
+- Timothys interests and background
+Interested in how we get "software into the real world". Focus on AI and "real world applications" -> "how it effects people"
+Techniques are physical design, drones -> "Beredskabsstyrelsen".
+
+- We discuss how it might work
+Martin presented the idea written in the Product Vision
+
+It is important that we discuss what we want to build, also to make our CV better.
+
+If we get a focus on human centered computing, with a focus on AI (in the broadest interpretation), Timothy would definitely be interested.
+
+Ideas for making maintenance easier was also on the table. Perhaps making the users maintain the machines, while getting some benefits / free use / proper payment?
+
 ### First developer meeting
 01/02/2022 - Martin BM
 
