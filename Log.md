@@ -1,6 +1,9 @@
 ### Second Supervisor meeting
 09/02/2022 - Martin BM
 
+The audio and notes taken by Jakob Skov can be found here:
+https://aaudk-my.sharepoint.com/personal/jsonde18_student_aau_dk/_layouts/15/Doc.aspx?sourcedoc={aa7609ad-c557-4302-b617-51f296415b03}&action=edit&wd=target%28P6%20project.one%7C%2Ffirst%20meeting%7Cce2dbb7c-f2d1-6e41-a0a2-396fd59b6660%2F%29
+
 Agenda with supervisor Timothy:
 
 - Feedback on previous mail (Potential AI, Red/Blue Ocean and What do we want?)
@@ -19,8 +22,8 @@ RaspberryPi would probably be easiest, since features are pre-build
 
 - What sensors could make sense?
 
-- Hobbsmeter for water usage
-- Relay to turn machine on/off
+Hobbsmeter for water usage
+Relay to turn machine on/off
 
 - Is there a rapport template we can use? How should it be structured?
 
