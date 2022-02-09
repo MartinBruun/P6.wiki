@@ -15,11 +15,15 @@ H
 
 H
 
-- What sensors could make sense? (Hubsmeter?)
+- What sensors could make sense? (Hobbsmeter?)
 
 H
 
-- Is there a rapport template we can use?
+- Is there a rapport template we can use? How should it be structured?
+
+H
+
+- We have estimated 2 work days pr. week (except last 3 weeks only). How does that sound?
 
 H
 
