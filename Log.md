@@ -5,27 +5,41 @@ Agenda with supervisor Timothy:
 
 - Feedback on previous mail (Potential AI, Red/Blue Ocean and What do we want?)
 
-H
+It is important we focus on what is needed, what is not yet made? Focus on the problem analysis part.
+For machine learning, it is important to have proper data, and focus on the fact that we should not reinvent the spoon
+We should get buy-in from our stakeholders, regarding the specific direction we want to go with the project.
 
 - What language should we write in?
 
-H
+It depends on the hardware chosen
 
 - Which hardware would be useful (RaspberryPi? Arduino?)
 
-H
+RaspberryPi would probably be easiest, since features are pre-build
 
-- What sensors could make sense? (Hobbsmeter?)
+- What sensors could make sense?
 
-H
+- Hobbsmeter for water usage
+- Relay to turn machine on/off
 
 - Is there a rapport template we can use? How should it be structured?
 
-H
+Tim created a template for us. Rasmus was made to be the owner
+It is ok to code examples, as long as it supports the story, but it will not that important to Tim
+
 
 - We have estimated 2 work days pr. week (except last 3 weeks only). How does that sound?
 
-H
+Its fine, as long as we can live up to the curriculum
+
+- Supervisor meeting expectations and agreements
+
+Meetings will be scheduled on wednesday
+Can read a small amount on tuesday, but don't expect a lot of time.
+When it gets closer to the final or something larger, it should be scheduled.
+Meetings should be at around 30-45 minutes. More, shorter meetings are preferable.
+We should have fewer meetings in the beginning, due to courses.
+It would be preferable to meet in person.
 
 ### First Supervisor meeting
 03/02/2022 - Martin BM
