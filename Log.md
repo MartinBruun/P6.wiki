@@ -1,3 +1,28 @@
+### Second Supervisor meeting
+09/02/2022 - Martin BM
+
+Agenda with supervisor Timothy:
+
+- Feedback on previous mail (Potential AI, Red/Blue Ocean and What do we want?)
+
+H
+
+- What language should we write in?
+
+H
+
+- Which hardware would be useful (RaspberryPi? Arduino?)
+
+H
+
+- What sensors could make sense? (Hubsmeter?)
+
+H
+
+- Is there a rapport template we can use?
+
+H
+
 ### First Supervisor meeting
 03/02/2022 - Martin BM
 
