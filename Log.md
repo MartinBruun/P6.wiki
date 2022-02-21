@@ -1,3 +1,17 @@
+### First Sprint Meeting
+21/02/2022 - Martin BM
+
+First planning, containing both general "overview" things, grooming and planning:
+
+Overview:
+- We expect 3 sprints of 10 days each, where the first sprint is from today (21/02) to 28/03
+- We accept the milestones at the current time as our current work-in-progress
+- We use camelCase in dart, snake_case in python.
+- use the tag "MIS Name" to signal some comments may not be removed (Name is the name of the developer giving the MIS tag). All other comments may be removed.
+- Indentation is 4 spaces in python, dart uses its own system. 
+- We need to download some VSCode extensions for dart/flutter (Flutter Feature Scaffolding, Flutter, Bracket Pair Colourizer)
+- The team received a thorough presentation of each of the four applications (mobile, web, box and ML) with its present architechture
+
 ### Second Supervisor meeting
 09/02/2022 - Martin BM
 
