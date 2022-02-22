@@ -12,6 +12,8 @@ Overview:
 - We need to download some VSCode extensions for dart/flutter (Flutter Feature Scaffolding, Flutter, Bracket Pair Colourizer)
 - The team received a thorough presentation of each of the four applications (mobile, web, box and ML) with its present architechture
 
+Due to problems in regards to standardising the code so we all would have the same base branch to work on, the grooming and sprint planning would be scheduled for the coming friday (25/02)
+
 ### Second Supervisor meeting
 09/02/2022 - Martin BM
 
